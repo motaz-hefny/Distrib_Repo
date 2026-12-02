@@ -1,14 +1,14 @@
 Package: moteklab-metaforge
-Version: 1.0.0
+Version: 1.0.1
 Architecture: amd64
 Maintainer: MoTekLab
-Installed-Size: 23871
+Installed-Size: 23956
 Depends: ffmpeg, mkvtoolnix, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/moteklab_metaforge_1.0.0_amd64.deb
-Size: 7158388
-MD5sum: 0c0042420ff01809da627e16a74a5cb7
-SHA1: a60571c08a7481961bac5a263e8378ef94842e21
-SHA256: 059a313b6b753cff48bc7c329e31e26bd5eef6782627476ea3e91a4b2c8b29e6
+Filename: pool/main/moteklab_metaforge_1.0.1_amd64.deb
+Size: 7179780
+MD5sum: 027ef159747a01a95b04b83880096522
+SHA1: 29585b6ba1a48f6a9a945d54db0c5b5a55853d8d
+SHA256: c0382006ab39b340c2cb815f1f86e7680a12c90cd8671b4a1f3ef6cd05051aeb
 Priority: optional
 Description: MoTekLab MetaForge — Media metadata tagger
  (none)
