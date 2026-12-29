@@ -16,11 +16,11 @@ Some MoTekLab applications are open source (with their full code in dedicated pu
 
 ## Applications Included in the MoTekLab Ecosystem
 
-### 1. MoTekLab MetaForge (`v1.0.1`) — Linux Media Metadata Tagger
-- **What it does:** Automatically discovers metadata, posters, cast credits, chapters, and Kodi/Jellyfin/Emby `.nfo` XML files for your local MKV, MP4, M4V, and M4A video libraries, then writes tags with a crash-safe, instant MP4 engine (446 ms on 1.09 GB SMB3 movies, 16–25 ms on local TV episodes, zero `mdat` copying) and direct `mkvpropedit` MKV tagging.
-- **Why use it:** Works out of the box with zero API keys (Wikipedia, Wikidata, TVmaze, Apple TV, Elcinema), supports optional local keychain keys (TMDB/TVDB/OMDb) with multi-source TV episode enrichment and in-memory poster caching, includes a 1-click in-app updater directly from `Distrib_Repo`, isolates mixed Arabic/English BiDi titles cleanly, and runs 100% locally with zero telemetry.
+### 1. MoTekLab MetaForge (`v1.2.0`) — Linux Media Metadata Tagger
+- **What it does:** Automatically discovers metadata, posters, cast credits, chapters, and Kodi/Jellyfin/Emby `.nfo` XML files for your local MKV, MP4, M4V, and M4A video libraries, then writes tags and chapters with a crash-safe MP4 engine (Nero `chpl` chapters, 446 ms on 1.09 GB SMB3 movies, 16–25 ms on local TV episodes, zero `mdat` copying) and direct `mkvpropedit` MKV tagging.
+- **Why use it:** Security-hardened (0 Rust crate advisories, strict IPC validation), strict Movie vs. TV search isolation, double-confirmed Wipe All Metadata, ChapterDB Plex Archive (85k+ sets) with preview/export/cache refresh, 5–15× faster scene detection with live sensitivity slider & cancel, native `.xml` drag-and-drop, bilingual EN/AR About & Help docs, and a 1-click in-app updater directly from `Distrib_Repo`.
 - **Availability:** Freeware (private source repo; public `.deb`, `.rpm`, `.AppImage`, and APT repo hosted here).
-- **Links:** [Product Page](https://www.moteklab.com/metaforge) · [v1.0 Release Guide](https://www.moteklab.com/blog/moteklab-metaforge-crash-safe-mp4-engine) · [Complete Guide](https://www.moteklab.com/blog/moteklab-metaforge-complete-guide) · [Download v1.0.1](https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v1.0.1) · [Specs](metaforge/README.md)
+- **Links:** [Product Page](https://www.moteklab.com/metaforge) · [v1.2.0 Release Guide](https://www.moteklab.com/blog/moteklab-metaforge-v1-2-0-security-chapters-release) · [v1.0 Engine Guide](https://www.moteklab.com/blog/moteklab-metaforge-crash-safe-mp4-engine) · [Complete Guide](https://www.moteklab.com/blog/moteklab-metaforge-complete-guide) · [Download v1.2.0](https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v1.2.0) · [Specs](metaforge/README.md)
 
 ### 2. MoTekLab Proxy Suite (`v2.6.3`) — Linux Multi-Hop Proxy Routing & Diagnostics
 - **What it does:** A local-first Linux desktop utility for multi-hop SOCKS5/HTTP proxy chaining (Cascade mode), real-time latency and health telemetry, Judge verification, SSRF security hardening, and automated Chromium regional QA testing.

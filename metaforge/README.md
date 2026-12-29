@@ -1,6 +1,6 @@
 # MoTekLab MetaForge — Universal Distribution & Updates
 
-[![Latest Release](https://img.shields.io/badge/release-v1.0.1-rose.svg)](https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v1.0.1)
+[![Latest Release](https://img.shields.io/badge/release-v1.2.0-rose.svg)](https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v1.2.0)
 [![License: Proprietary](https://img.shields.io/badge/license-Freeware-blue.svg)](https://moteklab.com)
 [![Platform: Linux](https://img.shields.io/badge/platform-Linux-orange.svg)](#installation-options)
 
@@ -8,7 +8,18 @@
 
 ---
 
-## What's New in v1.0.1 & v1.0.0
+## What's New in v1.2.0 (incl. v1.1.0–v1.1.2)
+
+- **Crash-Safe MP4 Nero `chpl` Chapter Writing (v1.2.0):** Writes chapters (100-ns ticks, max 255, UTF-8 safe) directly into `.mp4`, `.m4v`, and `.m4a` via the atomic `apply_moov_transform` engine while preserving `udta.meta`, `covr`, `mvhd`, `trak`, and `mvex`.
+- **Fast Scene Detection with Live Progress, Cancel & Sensitivity Slider (v1.1.1–v1.2.0):** Fixed ffmpeg 5/6/7 `lavfi.scd.score`/`time` parsing, added `scale=320:-2,scdet=threshold=...` + `-an -sn -dn` for 5–15× faster scans, live progress bar + Cancel button, and a `Sens` slider (`4–35`, default `12`).
+- **ChapterDB Plex Archive, Preview, Export & Cache Refresh (v1.1.0–v1.2.0):** Searches 85,554+ sets from `chapterdb.plex.tv`, previews chapter tables before applying, exports to `.xml` or OGM `.txt`, and adds **Preferences → Cache** stats + atomic **Refresh ChapterDB Archive**.
+- **Native `.xml` File Picker & Drag-and-Drop (v1.1.1–v1.1.2):** Native `.xml` picker (`Import XML…`) plus OS drag-and-drop intercepted via `tauri://drag-drop` with auto-switch to the **Chapters** tab.
+- **Security Hardening & Dependency Upgrades (v1.1.0):** Upgraded `quick-xml` (`0.43`) and transitive Rust crates (**0 security vulnerabilities** across 514 crates), patched critical `vite` RCE via `npm audit fix`, hardened IPC URL/path/image validation, updater allowlist, and `HelpViewer` markdown escaping.
+- **Strict Movie vs. TV Isolation & Double-Confirmed Wipe All Metadata (v1.1.0):** Enforced strict Movie/TV filtering across all providers with UI badges; added invariant-compliant **Wipe All Metadata** with a 2-step confirmation dialog (350 ms Step 2 guard).
+- **Bilingual About & Help Docs (v1.1.0–v1.2.0):** Added `English | العربية` toggle in `AboutDialog` and bilingual `chapters.md` Help guides.
+- **Full Technical Write-Up:** [MoTekLab MetaForge v1.2.0 Release Guide](https://www.moteklab.com/blog/moteklab-metaforge-v1-2-0-security-chapters-release)
+
+## Previous Highlights (v1.0.1 & v1.0.0)
 
 - **1-Click In-App Updater from `Distrib_Repo` (v1.0.1):** Live download progress bar with package header verification and zero privilege escalation — AppImage builds atomically self-update in place with a 1-click Restart button, while `.deb`/`.rpm` installs download and open directly in your native software installer (Discover / GNOME Software / GDebi), with multi-app `Distrib_Repo` release filtering.
 - **crash-safe, instant MP4 tagging engine (v1.0.0):** Completely replaced legacy in-place MP4 writes with a multi-strategy engine (`unchanged`, bounded `patch`, two-stage crash-safe `eof_relocate`, and verified `rewrite`). Tags a 1.09 GB movie over SMB3 in **446 ms** (55x faster, zero `mdat` bytes copied or shifted) and local TV episodes in **16–25 ms**, backed by kernel `statfs().f_type` network filesystem detection, `fsync()` + fresh-FD verification, and `$XDG_STATE_HOME/moteklab_metaforge/writes.jsonl` audit journaling.
