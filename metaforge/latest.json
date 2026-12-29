@@ -1,5 +1,7 @@
 {
-  "version": "0.10.2",
-  "url": "https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v0.10.2",
-  "notes": "MoTekLab MetaForge v0.10.2: In-app release update notification dot and About dialog Check for Updates center with 1-click APT upgrade command copy; bounded Damerau-Levenshtein typo tolerance & punctuation/apostrophe invariance; two-tier TV series year matching; OMDb apostrophe fallback; instant in-place atomic MP4 tagging via mp4ameta; Kodi/Jellyfin/Emby XML .nfo exporter; and concurrent multi-source search."
+  "version": "1.2.0",
+  "url": "https://github.com/motaz-hefny/Distrib_Repo/releases/tag/v1.2.0",
+  "blogUrl": "https://www.moteklab.com/blog/moteklab-metaforge-v1-2-0-security-chapters-release",
+  "productUrl": "https://www.moteklab.com/metaforge",
+  "notes": "MoTekLab MetaForge v1.2.0 (rolls up v1.1.0–v1.2.0): Crash-safe MP4 Nero chpl v1 chapter writing (preserving udta.meta, covr, mvhd, trak, mvex); ChapterDB Plex Archive (85,554+ sets) with preview, .xml/.txt export, and atomic Preferences -> Cache refresh; 5-15x faster FFmpeg scene detection with live progress bar, Cancel, and Sens threshold slider (4-35); native Tauri drag-and-drop and file picker for chapter XML files; quick-xml 0.43 & Rust crate security upgrades (0 vulnerabilities across 514 crates), Vite RCE fix, hardened IPC/URL/path/image/markdown validation; strict Movie vs. TV search isolation across all providers; double-confirmed Wipe All Metadata (2-step, 350ms guard); and bilingual English/Arabic About & Help docs."
 }
